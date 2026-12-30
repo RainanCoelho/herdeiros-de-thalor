@@ -11,7 +11,7 @@ quiser dentro do alcance dela, e os golpes pegam uma **área**.
 
 ## Baixar e jogar (Windows)
 
-1. Abra a aba **[Releases](../../releases/latest)** e baixe `HerdeirosDeThalor-v0.12-windows.zip`.
+1. Abra a aba **[Releases](../../releases/latest)** e baixe `HerdeirosDeThalor-v0.13-windows.zip`.
 2. Extraia o zip numa pasta.
 3. Abra o `HerdeirosDeThalor.exe`. Os dois arquivos (`.exe` e `.pck`) precisam ficar na mesma pasta.
 
@@ -21,15 +21,20 @@ Se o Windows mostrar "O Windows protegeu o computador", clique em **Mais informa
 Requisitos: Windows 10 ou 11 (64 bits) e placa de vídeo com Vulkan.
 Se o jogo pesar no seu PC, vá em **Opções** e escolha a qualidade **Baixa** ou **Média**.
 
-## Novo na v0.12
+## Novo na v0.13
 
-- **Ordens em conjunto (em teste).** Você planeja o turno de todas as criaturas, elas andam juntas e os golpes saem um
-  por um. Os muros ficam marcados no chão até todos andarem. Prefere o jeito antigo? **Opções → Turno → Um de cada vez**.
-- **Quatro criaturas novas:** Sapo, Louva-a-deus, Espantalho e Caracol. Agora são 18.
-- **Construções.** A raridade nova, **Épica**, ergue bigorna, totem, torre, poço ou estandarte perto da sua esfera.
-- **32 cartas**, com artes e textos novos e relevo em 3D.
-- **Baralho de 19 cartas:** 6 Comuns, 4 Raras, 2 Épicas, 1 Suprema, 2 Lendárias e 4 Específicas.
-- **Menu, montagem do time e botões** refeitos.
+- **Você escolhe a ordem dos ataques.** Com dois ou mais planejados, uma lista aparece à esquerda: arraste ou use as
+  setas para decidir quem ataca primeiro.
+- **Nenhum ataque atravessa muros**, de nenhum dos dois times, nem os que vão pelo alto ou por baixo da terra. Veneno,
+  espinhos e areia também param ali.
+- **As cartas Específicas têm dono.** Só funcionam com ele na arena, e deixam mais forte o próximo golpe dele: a
+  Muralha de Cristal é do Yeti (Muro de Gelo) e a Fonte de Vida é da Maga das Marés (Águas Curativas).
+- **Caracol:** a gosma agora cai onde você mirar, de 2 a 8 m, e o sino alcança 5 m.
+- **Círculos de luz** mais limpos no chão, sem símbolos.
+
+![A lista com a ordem dos ataques, à esquerda](imagens/v013_01_ordem.jpg)
+
+![Mirando a gosma do Caracol](imagens/v013_02_gosma.jpg)
 
 ![Planejando o turno: as sombras mostram onde cada criatura vai parar](imagens/v012_03_ordens.jpg)
 
@@ -45,7 +50,8 @@ Se o jogo pesar no seu PC, vá em **Opções** e escolha a qualidade **Baixa** o
 4. No seu turno, cada criatura pode **andar** uma vez e usar **um golpe**, na ordem que você quiser. Uma
    sombra mostra onde ela vai parar, e o botão direito desfaz. Você também pode
    **invocar** (tecla Q) e usar até **3 cartas** (tecla E), pagando com mana.
-5. Clique em **Executar ordens** (ou aperte Espaço): todas andam juntas e depois os golpes saem na ordem numerada.
+5. Clique em **Executar ordens** (ou aperte Espaço): todas andam juntas e depois os golpes saem na ordem que você
+   escolheu na lista **Ordem dos ataques**.
 6. Vence quem **quebrar a esfera** do outro. A partir da rodada 15 as duas começam a rachar sozinhas.
 
 ![Montar o time](imagens/v012_02_time.jpg)
@@ -55,8 +61,8 @@ Se o jogo pesar no seu PC, vá em **Opções** e escolha a qualidade **Baixa** o
 - **Área.** O golpe aparece no chão antes de confirmar: um cone à frente, um círculo em volta ou um ponto longe.
 - **Chance de acertar.** Aparece em cima de cada alvo. Pelas costas é +20%, pelo lado +10%, e no fim do alcance do
   golpe é -10%. Às vezes sai um crítico, com 50% a mais de dano.
-- **Terreno.** Brasa, veneno e espinhos ferem quem fica em cima; a areia atrapalha a mira; paredes barram a
-  passagem e os golpes.
+- **Terreno.** Brasa, veneno e espinhos ferem quem fica em cima; a areia atrapalha a mira; muros barram a
+  passagem e todos os ataques.
 
 ## Personagens
 
@@ -167,5 +173,5 @@ Jogou? Conte na aba **[Issues](../../issues)** (precisa de conta no GitHub) ou d
 
 ---
 
-Versão 0.12 (protótipo). Feito com Godot 4.5. Este repositório traz apenas o jogo para download;
+Versão 0.13 (protótipo). Feito com Godot 4.5. Este repositório traz apenas o jogo para download;
 o código-fonte não está público.
