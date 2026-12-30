@@ -21,6 +21,23 @@ Se o Windows mostrar "O Windows protegeu o computador", clique em **Mais informa
 Requisitos: Windows 10 ou 11 (64 bits) e placa de vídeo com Vulkan.
 Se o jogo pesar no seu PC, vá em **Opções** e escolha a qualidade **Baixa** ou **Média**.
 
+## Baixar e jogar (Linux, em teste)
+
+1. Na mesma aba **[Releases](../../releases/latest)**, baixe `HerdeirosDeThalor-v0.14-linux.zip` e extraia.
+2. Abra um terminal na pasta extraída e rode:
+
+   ```bash
+   chmod +x HerdeirosDeThalor.x86_64
+   ./HerdeirosDeThalor.x86_64
+   ```
+
+   O arquivo `.pck` precisa ficar na mesma pasta.
+
+É a **primeira versão para Linux**. Ela abriu e rodou no Ubuntu 24.04, mas ainda não foi testada com placa de vídeo.
+Se algo sair errado, conte na aba [Issues](../../issues) qual é a sua distribuição e a sua placa.
+
+Requisitos: Linux de 64 bits (x86_64) e placa de vídeo com Vulkan.
+
 ## Novo na v0.14
 
 - **Campanha, capítulo 1.** Você sai de casa, atravessa a Capital a pé, escolhe uma das quatro guildas, treina e parte
