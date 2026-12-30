@@ -4,14 +4,14 @@
 
 Batalhas por turnos em **campo aberto**, com criaturas de fantasia. Você voa sobre o mapa-múndi, escolhe um lugar,
 monta um time de até **8 criaturas** e um **baralho de 19 cartas**, e luta ali mesmo contra o computador. Cada lado
-defende uma **esfera de invocação**: quem quebrar a do outro vence. Não há casas no chão: cada criatura anda para onde
+defende uma **orbe de invocação**: vence quem quebrar a do outro ou derrotar todas as criaturas dele. Não há casas no chão: cada criatura anda para onde
 quiser dentro do alcance dela, e os golpes pegam uma **área**.
 
 ![Mapa-múndi](imagens/v010_02_mapa.jpg)
 
 ## Baixar e jogar (Windows)
 
-1. Abra a aba **[Releases](../../releases/latest)** e baixe `HerdeirosDeThalor-v0.13-windows.zip`.
+1. Abra a aba **[Releases](../../releases/latest)** e baixe `HerdeirosDeThalor-v0.14-windows.zip`.
 2. Extraia o zip numa pasta.
 3. Abra o `HerdeirosDeThalor.exe`. Os dois arquivos (`.exe` e `.pck`) precisam ficar na mesma pasta.
 
@@ -21,20 +21,30 @@ Se o Windows mostrar "O Windows protegeu o computador", clique em **Mais informa
 Requisitos: Windows 10 ou 11 (64 bits) e placa de vídeo com Vulkan.
 Se o jogo pesar no seu PC, vá em **Opções** e escolha a qualidade **Baixa** ou **Média**.
 
-## Novo na v0.13
+## Novo na v0.14
 
-- **Você escolhe a ordem dos ataques.** Com dois ou mais planejados, uma lista aparece à esquerda: arraste ou use as
-  setas para decidir quem ataca primeiro.
-- **Nenhum ataque atravessa muros**, de nenhum dos dois times, nem os que vão pelo alto ou por baixo da terra. Veneno,
-  espinhos e areia também param ali.
-- **As cartas Específicas têm dono.** Só funcionam com ele na arena, e deixam mais forte o próximo golpe dele: a
-  Muralha de Cristal é do Yeti (Muro de Gelo) e a Fonte de Vida é da Maga das Marés (Águas Curativas).
-- **Caracol:** a gosma agora cai onde você mirar, de 2 a 8 m, e o sino alcança 5 m.
-- **Círculos de luz** mais limpos no chão, sem símbolos.
+- **Campanha, capítulo 1.** Você sai de casa, atravessa a Capital a pé, escolhe uma das quatro guildas, treina e parte
+  para a primeira missão. Os textos e os personagens da cidade ainda são provisórios.
+- **A Capital para andar por dentro**, em vista isométrica: rua de paralelepípedos em 3D, grama que balança com o vento,
+  árvores, gente, pombos e fumaça nas chaminés.
+- **O mapa-múndi tem névoa.** Você só vê os lugares por onde já passou.
+- **A orbe anda (teste).** Ela agora flutua, e você pode levá-la pelo campo: cada 3 m custam 1 de mana. As criaturas e
+  construções nascem em volta de onde ela estiver, mas ela fica mais exposta. Dá para desligar em **Opções → Orbe**.
+- **Dois jeitos de vencer:** quebrar a orbe inimiga ou derrotar todas as criaturas do adversário. A orbe agora tem 16 de vida.
+- **Treino novo**, no campo ao lado da Guilda, com bonecos de palha. Também dá para testar qualquer carta.
+- **Clique duplo** não escolhe mais dois botões de uma vez.
+
+![A Grande Guilda](imagens/v014_02_guilda.jpg)
+
+![A escolha da guilda](imagens/v014_03_guildas.jpg)
+
+![A praça da Capital](imagens/v014_06_praca.jpg)
+
+![Movendo a orbe: a distância, o preço e até onde daria para invocar](imagens/v014_05_orbe.jpg)
+
+![O campo de treino](imagens/v014_04_treino.jpg)
 
 ![A lista com a ordem dos ataques, à esquerda](imagens/v013_01_ordem.jpg)
-
-![Mirando a gosma do Caracol](imagens/v013_02_gosma.jpg)
 
 ![Planejando o turno: as sombras mostram onde cada criatura vai parar](imagens/v012_03_ordens.jpg)
 
@@ -44,15 +54,15 @@ Se o jogo pesar no seu PC, vá em **Opções** e escolha a qualidade **Baixa** o
 
 ## Como se joga
 
-1. No **Mapa-Mundi**, clique num lugar e em **Travar batalha**. A **Batalha Rápida**, no menu, vai direto para a luta.
+1. Comece pela **Campanha**. Ou, no **Mapa-Mundi**, clique num lugar e em **Travar batalha**. A **Batalha Rápida**, no menu, vai direto para a luta.
 2. **Monte o time**: até 8 criaturas, e pode repetir. O computador entra com um time sorteado, que você pode trocar.
 3. **Ponha até 4 criaturas** em volta da sua esfera e clique em **Começar a luta**.
 4. No seu turno, cada criatura pode **andar** uma vez e usar **um golpe**, na ordem que você quiser. Uma
    sombra mostra onde ela vai parar, e o botão direito desfaz. Você também pode
-   **invocar** (tecla Q) e usar até **3 cartas** (tecla E), pagando com mana.
+   **invocar** (tecla Q), usar até **3 cartas** (tecla E) e **mover a orbe** (tecla R), pagando com mana.
 5. Clique em **Executar ordens** (ou aperte Espaço): todas andam juntas e depois os golpes saem na ordem que você
    escolheu na lista **Ordem dos ataques**.
-6. Vence quem **quebrar a esfera** do outro. A partir da rodada 15 as duas começam a rachar sozinhas.
+6. Vence quem **quebrar a orbe** do outro ou **derrotar todas as criaturas** dele. A partir da rodada 15 as duas começam a rachar sozinhas.
 
 ![Montar o time](imagens/v012_02_time.jpg)
 
@@ -139,8 +149,9 @@ O mundo é uma maquete vista de cima, com **48 lugares**, cada um com a sua aren
 
 ## Outros modos
 
-![Menu principal](imagens/v012_01_menu.jpg)
+![Menu principal](imagens/v014_01_menu.jpg)
 
+- **Campanha**: o primeiro dia como invocador, andando pela Capital.
 - **Batalha Rápida**: direto para a luta na floresta.
 - **Campo de Treino**: teste os golpes de qualquer figura em alvos que não revidam.
 - **Como Jogar**: as regras e os controles, em telas curtas.
@@ -153,8 +164,16 @@ O mundo é uma maquete vista de cima, com **48 lugares**, cada um com a sua aren
 | **Botão esquerdo + arrastar** | girar |
 | **Roda do mouse** | aproximar |
 | **Teclas de número** | escolher a ação do menu de baixo |
+| **Q / E / R** | abrir a orbe, abrir as cartas, mover a orbe |
 | **Espaço** | executar as ordens |
 | **Botão direito ou Esc** | cancelar ou desfazer a ordem |
+
+| Na cidade | |
+|---|---|
+| **W A S D** e **Shift** | andar e correr |
+| **Q / E** ou **botão direito** | girar a vista |
+| **F** | falar |
+| **M** | abrir o mapa |
 
 | No mapa-múndi | |
 |---|---|
@@ -173,5 +192,5 @@ Jogou? Conte na aba **[Issues](../../issues)** (precisa de conta no GitHub) ou d
 
 ---
 
-Versão 0.13 (protótipo). Feito com Godot 4.5. Este repositório traz apenas o jogo para download;
+Versão 0.14 (protótipo). Feito com Godot 4.5. Este repositório traz apenas o jogo para download;
 o código-fonte não está público.
