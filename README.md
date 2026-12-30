@@ -3,7 +3,7 @@
 *(antes chamado SummonWrights e Xeque-Mago)*
 
 Batalhas por turnos em **campo aberto**, com criaturas de fantasia. Você voa sobre o mapa-múndi, escolhe um lugar,
-monta um time de até **8 criaturas** e um **baralho de 17 cartas**, e luta ali mesmo contra o computador. Cada lado
+monta um time de até **8 criaturas** e um **baralho de 19 cartas**, e luta ali mesmo contra o computador. Cada lado
 defende uma **esfera de invocação**: quem quebrar a do outro vence. Não há casas no chão: cada criatura anda para onde
 quiser dentro do alcance dela, e os golpes pegam uma **área**.
 
@@ -11,7 +11,7 @@ quiser dentro do alcance dela, e os golpes pegam uma **área**.
 
 ## Baixar e jogar (Windows)
 
-1. Abra a aba **[Releases](../../releases/latest)** e baixe `HerdeirosDeThalor-v0.11-windows.zip`.
+1. Abra a aba **[Releases](../../releases/latest)** e baixe `HerdeirosDeThalor-v0.12-windows.zip`.
 2. Extraia o zip numa pasta.
 3. Abra o `HerdeirosDeThalor.exe`. Os dois arquivos (`.exe` e `.pck`) precisam ficar na mesma pasta.
 
@@ -21,33 +21,34 @@ Se o Windows mostrar "O Windows protegeu o computador", clique em **Mais informa
 Requisitos: Windows 10 ou 11 (64 bits) e placa de vídeo com Vulkan.
 Se o jogo pesar no seu PC, vá em **Opções** e escolha a qualidade **Baixa** ou **Média**.
 
-## Novo na v0.11
+## Novo na v0.12
 
-- **Esfera de invocação.** Você começa com até 4 criaturas em volta da sua esfera e invoca as outras com mana.
-- **28 cartas**, em cinco raridades: Comum, Rara, Específica, Lendária e Suprema. Elas curam, protegem e mudam o campo,
-  mas nunca tiram vida.
-- **Baralho seu.** Escolha 17 cartas em **Meu Baralho**: 6 Comuns, 4 Raras, 1 Suprema, 2 Lendárias e 4 Específicas.
-- **Arenas que se transformam.** Oito cartas trocam o cenário inteiro no meio da luta (floresta, areia, neve, pântano,
-  caverna, vulcão, fundo do mar e ruínas), cada uma com os eventos dela.
-- **Barreiras com vida.** Muros de gelo, tronco, pedra e obsidiana racham e quebram.
-- **Evolução das criaturas**, em **Minhas Criaturas**.
-- **Golem de Lava, Yeti e Maga das Marés** refeitos em 3D. As 14 criaturas agora têm esqueleto e golpes animados.
-- **Efeitos novos** para cada elemento e mais detalhes no chão das arenas.
+- **Ordens em conjunto (em teste).** Você planeja o turno de todas as criaturas, elas andam juntas e os golpes saem um
+  por um. Os muros ficam marcados no chão até todos andarem. Prefere o jeito antigo? **Opções → Turno → Um de cada vez**.
+- **Quatro criaturas novas:** Sapo, Louva-a-deus, Espantalho e Caracol. Agora são 18.
+- **Construções.** A raridade nova, **Épica**, ergue bigorna, totem, torre, poço ou estandarte perto da sua esfera.
+- **32 cartas**, com artes e textos novos e relevo em 3D.
+- **Baralho de 19 cartas:** 6 Comuns, 4 Raras, 2 Épicas, 1 Suprema, 2 Lendárias e 4 Específicas.
+- **Menu, montagem do time e botões** refeitos.
 
-![As cartas](imagens/v011_08_cartas.jpg)
+![Planejando o turno: as sombras mostram onde cada criatura vai parar](imagens/v012_03_ordens.jpg)
 
-![Montar o baralho](imagens/v011_02_baralho.jpg)
+![As cartas](imagens/v012_08_cartas.jpg)
+
+![Montar o baralho](imagens/v012_04_baralho.jpg)
 
 ## Como se joga
 
 1. No **Mapa-Mundi**, clique num lugar e em **Travar batalha**. A **Batalha Rápida**, no menu, vai direto para a luta.
 2. **Monte o time**: até 8 criaturas, e pode repetir. O computador entra com um time sorteado, que você pode trocar.
 3. **Ponha até 4 criaturas** em volta da sua esfera e clique em **Começar a luta**.
-4. No seu turno, cada criatura pode **andar** uma vez e usar **um golpe**, na ordem que você quiser. Você também pode
+4. No seu turno, cada criatura pode **andar** uma vez e usar **um golpe**, na ordem que você quiser. Uma
+   sombra mostra onde ela vai parar, e o botão direito desfaz. Você também pode
    **invocar** (tecla Q) e usar até **3 cartas** (tecla E), pagando com mana.
-5. Vence quem **quebrar a esfera** do outro. A partir da rodada 15 as duas começam a rachar sozinhas.
+5. Clique em **Executar ordens** (ou aperte Espaço): todas andam juntas e depois os golpes saem na ordem numerada.
+6. Vence quem **quebrar a esfera** do outro. A partir da rodada 15 as duas começam a rachar sozinhas.
 
-![A batalha](imagens/v011_03_batalha.jpg)
+![Montar o time](imagens/v012_02_time.jpg)
 
 - **Mana.** São 4 no começo e mais 3 por turno, até 10.
 - **Energia.** Cada golpe gasta energia, e cada criatura recupera 3 no começo do seu turno.
@@ -65,9 +66,11 @@ Se o jogo pesar no seu PC, vá em **Opções** e escolha a qualidade **Baixa** o
 | Golem de Lava | Tanque | 18 | 2,5 m | Soco de Lava, Fragmentação Vulcânica, Armadura de Obsidiana, Território Vulcânico, Muro de Obsidiana |
 | Yeti | Tanque | 16 | 3,5 m | Bola de Neve, Temperatura Congelante, Soco Forte, Muro de Gelo, Rugido Gélido |
 | Golem | Tanque | 18 | 4 m | Pisão, Soco Forte, Soco Energizado, Pancada de Espinhos, Parede de Pedra |
+| Sapo | Tanque | 11 | 3,5 m | Golpe de Lança, Cuspe de Lama, Escudada, Salto Preciso, Restauração |
 | Lobo Sombrio | Assassino | 9 | 5,5 m | Bote, Rasgar, Garras Giratórias, Espreitar, Uivo da Matilha |
 | Salamandra | Assassino | 9 | 6 m | Bola de Fogo, Cauda Ardente, Chão Escaldante, Salto Ígneo, Aumento de Temperatura |
 | Verme das Dunas | Assassino | 9 | 6 m | Mordida, Mergulho, Tempestade de Areia, Carapaça Resistente, Esmagar |
+| Louva-a-deus | Assassino | 9 | 5,5 m | Ataque em X, Giro de Lâminas, Pinça, Voo Rasante, Postura de Ameaça, Camuflagem |
 | Goblin Catapulta | Atirador | 8 | 3,5 m | Lançamento Preciso, Lançamento em Área, Bomba de Espinhos, Reparo |
 | Arqueira Élfica | Atirador | 8 | 4 m | Flechada, Leque de Flechas, Flecha Perfurante, Flecha Potente, Recuo, Meditação |
 | Geomante | Suporte | 12 | 3 m | Punho de Rocha, Chute de Pedregulho, Pilar Ascendente, Órbita de Pedras, Mão da Terra |
@@ -75,6 +78,10 @@ Se o jogo pesar no seu PC, vá em **Opções** e escolha a qualidade **Baixa** o
 | Fantasma | Suporte | 7 | 6 m | Mãos Penumbrais, Proteção Espiritual, Lanterna Ofuscante, Último Desejo, Toque da Alma |
 | Árvore Anciã | Suporte | 18 | 2 m | Ataque de Galho, Muro de Tronco, Pólen Atordoante, Raízes Devastadoras, Drenagem |
 | Maga das Marés | Suporte | 14 | 3,5 m | Jato d'Água, Maré Gelada, Véu de Névoa, Águas Curativas, Bolha d'Água |
+| Espantalho | Suporte | 10 | 4 m | Ataque dos Corvos, Duplicação Falsa, Olhar do Medo, Palha ao Vento, Fincado no Chão, Costurar |
+| Caracol | Suporte | 15 | 2,5 m | Toque do Sino, Toque Curador, Bloqueio de Gosma, Recolher na Concha, Santuário, Investida da Igreja |
+
+![Evoluir as criaturas](imagens/v012_05_criaturas.jpg)
 
 ![A arena transformada em neve](imagens/v011_04_arena_neve.jpg)
 
@@ -122,11 +129,11 @@ O mundo é uma maquete vista de cima, com **48 lugares**, cada um com a sua aren
 
 ![Vulcão](imagens/v010_05_vulcao.jpg)
 
-![Painel de um lugar](imagens/v010_07_painel.jpg)
+![Painel de um lugar](imagens/v012_06_mapa.jpg)
 
 ## Outros modos
 
-![Menu principal](imagens/v011_01_menu.jpg)
+![Menu principal](imagens/v012_01_menu.jpg)
 
 - **Batalha Rápida**: direto para a luta na floresta.
 - **Campo de Treino**: teste os golpes de qualquer figura em alvos que não revidam.
@@ -140,7 +147,8 @@ O mundo é uma maquete vista de cima, com **48 lugares**, cada um com a sua aren
 | **Botão esquerdo + arrastar** | girar |
 | **Roda do mouse** | aproximar |
 | **Teclas de número** | escolher a ação do menu de baixo |
-| **Botão direito ou Esc** | cancelar |
+| **Espaço** | executar as ordens |
+| **Botão direito ou Esc** | cancelar ou desfazer a ordem |
 
 | No mapa-múndi | |
 |---|---|
@@ -159,5 +167,5 @@ Jogou? Conte na aba **[Issues](../../issues)** (precisa de conta no GitHub) ou d
 
 ---
 
-Versão 0.11 (protótipo). Feito com Godot 4.5. Este repositório traz apenas o jogo para download;
+Versão 0.12 (protótipo). Feito com Godot 4.5. Este repositório traz apenas o jogo para download;
 o código-fonte não está público.
